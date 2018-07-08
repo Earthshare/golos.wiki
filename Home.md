@@ -1,5 +1,2 @@
-Initial snapshot
-
-API node config
-
-Tolstoy config
+[Initnal snapshot](https://github.com/Earthshare/golos/wiki/API-node-config)
+[API node config](https://github.com/Earthshare/golos/wiki/API-node-config)
